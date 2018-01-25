@@ -1,2 +1,2 @@
-# CLAW FORTRAN COMPILER Wiki
+# CLAW Compiler Wiki
 
