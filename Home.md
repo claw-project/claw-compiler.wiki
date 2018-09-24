@@ -1,3 +1,5 @@
-# CLAW Compiler Wiki
+![](https://claw-project.github.io/resources/logo_full_black.png)
 
-* [Compiler Configuration](Compiler-Configuration)
+# What's the CLAW Compiler
+
+
