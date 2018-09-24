@@ -3,4 +3,4 @@
   * [Compiler Configuration](Compiler-Configuration)
 
 * For Developer 
-  * IDEA IntelliJ 
+  * [IDEA IntelliJ](Set-up-IntelliJ-IDEA-for-the-translator)
