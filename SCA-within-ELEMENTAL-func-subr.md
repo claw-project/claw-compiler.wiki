@@ -1,5 +1,5 @@
 
-`ELEMENTAL` functions or subroutines have to be handled specifically within CLAW SCA transformation as the actual arguments of such function/subroutine is not known before the call is there.  
+`ELEMENTAL` functions or subroutines have to be handled specifically within CLAW SCA transformation as the actual arguments of such function/subroutine is not known before the call is made on the calling translation unit. 
 
 
 > The actual arguments in a reference to an elemental procedure can be either of the following:
