@@ -7,6 +7,7 @@ All scalar. For elemental functions, if the arguments are all scalar, the result
 One or more array-valued. The following rules apply if one or more of the arguments is array-valued:
 For elemental functions, the shape of the result is the same as the shape of the array actual argument with the greatest rank. If more than one argument appears then all actual arguments must be conformable.
 For elemental subroutines, all actual arguments associated with INTENT(OUT) and INTENT(INOUT) dummy arguments must be arrays of the same shape, and the remaining actual arguments must be conformable with them.
+[IBM](https://www.ibm.com/support/knowledgecenter/en/SS2MB5_14.1.0/com.ibm.xlf141.bg.doc/language_ref/elmntproc.html)
 
 ### Inside the elemental function/subroutine
 The `ELEMENTAL` function/subroutine is not transformed during the first pass on its translation unit. Only relevant information are stored in the XcodeML module file resulting for the pass. This file is named accordingly to the desired `target` and `directive` language passed by the user on the command line.
