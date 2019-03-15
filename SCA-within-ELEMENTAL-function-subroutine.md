@@ -23,5 +23,3 @@ my_module.openmp.gpu.claw.xmod
 
 This module file is used only by the CLAW XcodeML to XcodeML translator (CX2T) and not by the OMNI Compiler front-end.
 
-Extra information related to the SCA transformation are added as attributes in the root element `OmniFortranModule` of this file .
-
