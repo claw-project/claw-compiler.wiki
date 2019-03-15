@@ -25,6 +25,3 @@ This module file is used only by the CLAW XcodeML to XcodeML translator (CX2T) a
 
 Extra information related to the SCA transformation are added as attributes in the root element `OmniFortranModule` of this file .
 
-
-* `target_lang_path`: Path to the Fortran output file. 
-* `xcodeml_path`: Path to the XcodeML output file.
