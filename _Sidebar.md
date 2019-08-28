@@ -1,6 +1,7 @@
 * [Home](Home)
 * [How To Use](How-to-use)
   * [Compiler Configuration](Compiler-Configuration)
+  * [Dependency resolution](dependency-resolution)
 
 * For Developer 
   * SCA
